@@ -1,0 +1,18 @@
+# Minimum versions; M1 pins exact versions with `pip freeze` at the end of Phase 1.
+streamlit>=1.35
+tavily-python
+requests
+sentence-transformers
+transformers
+torch
+huggingface_hub   # Decision D1 (already a dependency of transformers)
+datasketch
+tldextract
+scikit-learn
+pandas
+numpy
+datasets
+tqdm
+python-dotenv
+pytest
+ruff

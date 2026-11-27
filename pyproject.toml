@@ -1,0 +1,14 @@
+# Tool configuration only (no packaging). Dependencies live in requirements.txt.
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-m 'not live'"
+markers = ["live: tests that call real external APIs (excluded by default)"]

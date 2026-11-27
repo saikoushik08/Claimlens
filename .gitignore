@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/cache/*
+!data/cache/.gitkeep
+data/fever/*
+!data/fever/.gitkeep
+results/
+.pytest_cache/
+.ruff_cache/
+data/liar/
+data/history/*
+!data/history/.gitkeep
+models/
